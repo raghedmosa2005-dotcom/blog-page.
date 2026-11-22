@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A blog article about web development">
+  <title>My Tech Blog - Getting Started with HTML5</title>
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.7; max-width: 1000px; margin: 0 auto; padding: 0 1rem;
+           display: grid; grid-template-columns: 3fr 1fr; gap: 0 2rem; }
+    body > header, body > footer { grid-column: 1 / -1; }
+    body > header { border-bottom: 2px solid #ddd; }
+    nav ul { list-style: none; display: flex; gap: 1.25rem; padding: 0; }
+    figure { margin: 1.5rem 0; }
+    img, iframe { max-width: 100%; }
+    figcaption { font-size: .9rem; color: #666; }
+    aside { background: #f5f5f5; padding: 1rem; align-self: start; border-radius: 8px; }
+    body > footer { border-top: 2px solid #ddd; margin-top: 2rem; text-align: center; }
+    @media (max-width: 700px) { body { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Tech Blog</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Articles</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <header>
+        <h2>Getting Started with HTML5</h2>
+        <>By <strong>Raghad Mousa</strong> |
+          <time datetime="2026-11-22">November 22, 2026</time>
+      </header>
+
+      <p>HTML5 is the foundation of every modern website. It describes the structure of a page, and it does so best when the elements we choose actually describe the meaning of the content.</p>
+      <p>In this article we look at why semantic elements matter, how they improve accessibility for screen-reader users, and how they help search engines understand what a page is about.</p>
+
+      <h3>Why Semantic Elements?</h3>
+      <p>Elements such as <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code> and <code>&lt;footer&gt;</code> tell the browser and assistive technology what role each part of the page plays, which a pile of generic containers can never do.</p>
+      <p>Semantic code is also easier to read, easier to maintain, and easier to style because the structure is clear at a glance.</p>
+
+      <figure>
+        <img src="https://placehold.co/600x300" alt="Diagram of a semantic page layout showing header, main, aside and footer" width="600" height="300">
+        <figcaption>Figure 1: A typical semantic page layout.</figcaption>
+      </figure>
+
+      <h3>Video Tutorial</h3>
+      <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/UB1O30fR-EE"
+        title="HTML crash course tutorial"
+        frameborder="0"
+        allowfullscreen></iframe>
+    </article>
+  </main>
+
+  <aside>
+    <section>
+      <h3>Related Articles</h3>
+      <ul>
+        <li><a href="#">CSS Flexbox Guide</a></li>
+        <li><a href="#">JavaScript Basics</a></li>
+        <li><a href="#">Responsive Design</a></li>
+        <li><a href="#">Web Accessibility 101</a></li>
+      </ul>
+    </section>
+    <section>
+      <h3>About the Author</h3>
+      <p>Raghad is a web developer who loves teaching beginners how to build clean, accessible websites.</p>
+    </section>
+  </aside>
+
+  <footer>
+    <address>
+      Contact: <a href="mailto:info@myblog.com">info@myblog.com</a>
+    </address>
+    <p>&copy; 2026 My Tech Blog. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
